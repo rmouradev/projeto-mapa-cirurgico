@@ -32,4 +32,32 @@ Crie um banco de dados no PostgreSQL chamado `Mapa_cirurgico`. Ao iniciar a apli
 ### 2. Iniciando a API (Java)
 ```bash
 cd backend-java
-./mvnw spring-boot:run
+./mvnw spring-boot:run 
+```
+A API estará disponível em http://localhost:8080.
+
+### 3. Iniciando o Painel (PHP)
+
+```bash
+cd frontend-php
+php -S localhost:8000
+```
+Acesse o painel web através de http://localhost:8000.
+
+📡 Endpoints da API
+A documentação base dos recursos REST expostos pelo Spring Boot:
+
+Método,Rota,Descrição
+GET,/api/agendamentos/mapa?data=YYYY-MM-DD,Retorna as cirurgias do dia selecionado
+POST,/api/agendamentos,Agenda uma nova cirurgia (Valida choque de horários)
+POST,/api/pacientes,Cadastra um novo paciente no sistema
+GET,/api/salas/ativas,Lista todas as salas cirúrgicas disponíveis
+
+👨‍💻 Autor
+Rodrigo Moura
+
+LinkedIn: https://www.linkedin.com/in/rmouradev/
+
+GitHub: https://github.com/rmouradev
+
+Este projeto foi desenvolvido como uma prova de conceito de integração entre sistemas legados/rápidos (PHP) e ambientes corporativos robustos (Java/Spring).
