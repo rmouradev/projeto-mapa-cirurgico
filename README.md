@@ -47,11 +47,12 @@ Acesse o painel web através de http://localhost:8000.
 📡 Endpoints da API
 A documentação base dos recursos REST expostos pelo Spring Boot:
 
-Método,Rota,Descrição
-GET,/api/agendamentos/mapa?data=YYYY-MM-DD,Retorna as cirurgias do dia selecionado
-POST,/api/agendamentos,Agenda uma nova cirurgia (Valida choque de horários)
-POST,/api/pacientes,Cadastra um novo paciente no sistema
-GET,/api/salas/ativas,Lista todas as salas cirúrgicas disponíveis
+| Método | Rota | Descrição |
+| :--- | :---: | ---: |
+| GET | /api/agendamentos/mapa?data=YYYY-MM-DD | Retorna as cirurgias do dia selecionado |
+| POST | /api/agendamentos | Agenda uma nova cirurgia (Valida choque de horários) |
+| POST | /api/pacientes | Cadastra um novo paciente no sistema |
+| GET | /api/salas/ativas | Lista todas as salas cirúrgicas disponíveis |
 
 👨‍💻 Autor
 Rodrigo Moura
